@@ -1,0 +1,14 @@
+# 微信数据与导出结果
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地口令/密钥缓存
+key.json
+imgkey.json
+.env
